@@ -23,7 +23,7 @@ EOT
         contains(["java", "javascript", "android", "objectivec", "swift", "ruby"], v.sdk_type)
       )
     ])
-    error_message = "must be one of: java, javascript, android, objectivec, swift, ruby"
+    error_message = "must be one of: \"java\", \"javascript\", \"android\", \"objectivec\", \"swift\", \"ruby\""
   }
 }
 
